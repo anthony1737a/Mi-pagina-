@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(120deg, #89f7fe, #66a6ff);
+    color: #333;
+  }
+  
+  header {
+    text-align: center;
+    padding: 2rem 1rem;
+    color: white;
+  }
+  
+  header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+  }
+  
+  .contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 2rem;
+  }
+  
+  .interes {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    width: 250px;
+    text-align: center;
+    padding: 1.5rem;
+    transition: transform 0.3s;
+  }
+  
+  .interes:hover {
+    transform: scale(1.05);
+  }
+  
+  .interes img {
+    width: 80px;
+    margin-bottom: 1rem;
+  }
+  
+  .interes h2 {
+    color: #3a6cf4;
+    margin-bottom: 0.5rem;
+  }
+  
+  .interes p {
+    font-size: 0.9rem;
+    color: #555;
+  }
+  
+  footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: rgba(255,255,255,0.3);
+    font-weight: bold;
+  }
